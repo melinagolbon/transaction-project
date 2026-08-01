@@ -1,0 +1,175 @@
+@import url("./fonts.css");
+
+body{
+    margin: 50px 10px;
+}
+
+h1 {
+color: var(--color-secondary-500);
+font-size: 2rem;
+}
+
+button{
+    border: 1px solid black;
+    display: block;
+    margin: 10rem auto;
+    width: 350px;
+    padding: 15px 50px;
+    color: #fff;
+    background-color: #009BAF;
+    border-radius: 1rem;
+    font-family: Vazirmatn;
+    font-size: 2rem;
+    border: none;
+    cursor: pointer;
+}
+
+.hidden{
+    display: none;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 3rem;
+}
+
+.search-box{
+    position: relative;
+    align-self: flex-end;
+
+}
+
+.search-box img{
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    left: 10px;
+    top: 12px;
+    cursor: pointer;
+
+}
+
+header input{
+    justify-items: flex-end;
+    border-radius: 1rem;
+    font-family: Vazirmatn;
+    font-weight: 200;
+    font-size: 1.25rem;
+    padding: 8px;
+    border: 1px solid var(--color-secondary-200);
+    width: 100%;
+    min-width: 25rem;
+    transition: border 0.09s ease;
+    cursor: pointer;
+
+}
+
+header input:focus{
+    border: 2px solid var(--color-secondary-300);
+    outline: none;
+
+}
+
+h2{
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    font-weight: normal;
+}
+
+.transaction-list{
+    background-color: #fff;
+    border-radius: 1.1rem;
+    padding: 5rem 4rem 1rem;
+    color: var(--color-secondary-500);
+    box-shadow: 0 5px 20px rgb(0, 0, 0, 0.08);
+    width: 100%;
+    min-width: 60px;
+}
+
+table{
+    border-collapse: collapse;
+    border: 1px solid var(--color-secondary-100);
+    font-size: 1.4rem;
+    width: 100%;
+    min-width: 50px;
+    margin: 3rem 0 10rem;
+}
+
+.table-icon{
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    cursor: pointer;
+}
+
+.table-icon img{
+    width: 7px;
+    height: 5px;  
+}
+
+thead{
+    background-color: var(--color-secondary-100);
+    padding: 3px 4px;
+    margin: 10px 0;
+}
+
+thead th{
+    font-weight: 300;
+    text-align: right;
+    padding: 7px 10px;
+}
+
+tbody td{
+    text-align: right;
+    padding: 7px 10px;
+    border-bottom: 1px solid var(--color-secondary-200);
+}
+
+.credit{
+    color: #ACD373;
+}
+
+.debit{
+    color: #FF5252;
+}
+
+.price{
+    color: black;
+}
+
+.price-sort-icon{
+    transition: transform 0.3s ease;
+}
+
+
+.rotate {
+    transform: rotate(180deg);
+}
+
+.date-sort-icon{
+    transition: transform 0.3s ease;
+}
+
+
+@media screen and (min-width:768px){
+    body{
+        margin: 100px 50px;
+    }
+    thead th{
+        padding: 10px 30px;
+
+    }
+    tbody td{
+        padding: 10px 30px;
+
+    }
+}
+
+@media screen and (min-width:1024px) {
+    body{
+        margin: 100px 100px;
+    }
+}
+

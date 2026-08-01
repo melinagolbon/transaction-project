@@ -1,0 +1,46 @@
+hit<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Transaction</title>
+    <link rel="stylesheet" href="./styles/index.css" />
+    <link rel="stylesheet" href="./styles/transaction.css">
+  </head>
+
+  <body>
+    <header>
+        <h1>لیست تراکنش‌ها</h1>
+        <div class="search-box hidden">
+            <input type="search" placeholder="جستجو تراکنش...">
+            <img src="../assets/icon/Search.png" alt="serach icon">
+        </div>
+    </header>
+
+    <button class="get-transaction">بارگذاری تراکنش‌ها</button>
+    
+      <div class="transaction-list hidden">
+        <h2>لیست تراکنش‌های شما</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>ردیف</th>
+                    <th>نوع تراکنش</th>
+                    <th class="table-icon sort-price">
+                        <p>مبلغ</p>
+                        <img src="../assets/icon/triangle.png" alt="آیکون مرتب سازی" class="price-sort-icon">
+                    </th>
+                    <th>شماره پیگیری</th>
+                    <th class="table-icon sort-date">
+                        <p>تاریخ تراکنش</p>
+                        <img src="../assets/icon/triangle.png" alt="آیکون مرتب سازی"class="date-sort-icon">
+                    </th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+    <script src="./js/index.js"></script>
+  </body>
+</html>
